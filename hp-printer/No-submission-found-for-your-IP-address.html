@@ -1,0 +1,205 @@
+ <!-- No submission found for your IP address.
+ -->
+<!doctype html>
+<html lang="en">
+  <head>
+        <meta charset="utf-8"> 
+  
+    <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>New Setup</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+   
+   <style>
+    /* Add your CSS styles here */
+        .hidden {
+            display: none;
+        }
+    .jk-btn{
+            padding:5px 30px 5px 30px; background-color:#0096d6; border-radius:5px;
+            border:0px; color:#fff; font-weight: bold;
+        }
+        
+        .jk-btn:hover{
+            padding:5px 30px 5px 30px; background-color:black; border-radius:5px;
+            border:0px; color:#fff; font-weight: bold;
+        }
+        
+        p{
+            color:#787878;
+            font-family: 'Poppins';
+        }
+        
+        h4{
+            color:#0d6efd;
+            font-weight: 600;
+        }
+        
+        #loading-bar-spinner.spinner {
+        left: 50%;
+        margin-left: -20px;
+        top: 50%;
+        margin-top: -20px;
+        position: absolute;
+        z-index: 19 !important;
+        animation: loading-bar-spinner 400ms linear infinite;
+            }
+        
+        #loading-bar-spinner.spinner .spinner-icon {
+            width: 40px;
+            height: 40px;
+            border:  solid 4px transparent;
+            border-top-color:  #00C8B1 !important;
+            border-left-color: #00C8B1 !important;
+            border-radius: 50%;
+        }
+        
+        @keyframes loading-bar-spinner {
+          0%   { transform: rotate(0deg);   transform: rotate(0deg); }
+          100% { transform: rotate(360deg); transform: rotate(360deg); }
+        }
+ 
+ 
+ 
+#pleas{display:none;}
+#searching-loding{display:none;}
+#searching-usb{display:none;}
+#searching-error{display:none;}
+#searching-check-usb-cable{display:none;}
+#searching-check-drivers{display:none;}
+#offme{display:none;}
+#showsol{display:none;}
+#imgoff{display:none;}
+
+   </style>
+   
+   
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script >
+        $(document).ready(function()
+            { 
+                $('#pleas').delay(1000).fadeIn(); $('#pleas').delay(16000).fadeOut();
+                $('#searching-loding').delay(0000).fadeIn(); $('#searchingon').delay(3000).fadeOut();
+              $('#searching-usb').delay(3000).fadeIn(); $('#searching-usb').delay(5000).fadeOut();
+              $('#searching-error').delay(10000).fadeIn(); $('#searching-error').delay(3425000).fadeOut();
+              $('#searching-check-usb-cable').delay(12000).fadeIn(); $('#searching-check-usb-cable').delay(3425000).fadeOut();
+              $('#searching-check-drivers').delay(14000).fadeIn(); $('#searching-check-drivers').delay(3425000).fadeOut();
+              $('#offme').delay(0).fadeIn(); $('#offme').delay(16000).fadeOut();
+              $('#showsol').delay(17000).fadeIn(); $('#showsol').delay(15034500).fadeOut(); 
+               $('#livechat').delay(2000).fadeIn(); $('#livechat').delay(999999999).fadeOut();
+              
+         });
+  
+    
+    </script>
+  </head>
+  <body style="font-family: 'Poppins';">
+    <div class="container-fluid">
+    <div class="row" >
+        <div class="col">
+        <p>Verify your printer's USB connection for a seamless setup process.</p>
+        <hr />
+      </div>
+    </div>
+  </div>
+  <div class="container text-center " style="">
+    <div class="row align-items-center" style="padding: 10px; 0px 10px 0px">
+        <div class="col" style=" ">
+             
+             <p id="pleas"><b>Please wait...</b></p>
+             <img src="usb-detup.jpg" class="img-fluid" style="width:28%" alt="...">
+             
+        </div>
+      </div>
+      <div class="row">
+          <div class="col" style=" " id="initialContent">
+         
+         
+          <div id="offme">
+            <div id="loading-bar-spinner" class="spinner"><div id="searchingon" class="spinner-icon"></div></div> <!--- 1st on and then off --->
+            
+            <p id="searching-usb" style="text-align: center;">
+              <span style="display: inline-flex; align-items: center;">
+                <img src="loding.gif" alt="Your Image" style="height: 32px; margin-right: 5px;">
+                Searching for USB Port...
+               </span>
+             </p>
+            
+             <p id="searching-error" style="text-align: center; color:red">
+              <span style="display: inline-flex; align-items: center;">
+                <img src="loding.gif" alt="Your Image" style="height: 32px; margin-right: 5px;">
+                Loading Error...
+               </span>
+             </p>
+             
+            <p id="searching-check-usb-cable" class="myElement" >1. Check USB cable connected both side</p>
+            <p id="searching-check-drivers">2. Check your device driver (USB Port Drivers)</p>
+            
+          </div> 
+              
+          <div id="showsol"> 
+            <div class="">
+              <span style="font-size:18px"><b>USB connection failed.</b></span>
+                <ul style="color:red" class="list-group">
+                  <li class="list-group-item">Check USB cable on both ends. <a href="fixing.html">Retry</a></li>
+                  <li class="list-group-item">Check USB port drivers. <a href="find-drivers.php?imgname=usb-detup.jpg">Check Drivers</a></li> 
+                </ul>                     
+            </div>
+            
+            
+            <div class="container text-center" style="padding-top:20px">
+            <div style=" " class="row">
+              <div class="col-5">
+                <form action="fixing.html">
+                  <button style="font-size: 12px;" class="btn btn-primary">Fix Issue</button>
+                </form>
+              </div>
+              <div class="col-7 btn_s">
+                <button id="showModalButton" style="font-size: 12px;" class="btn btn-primary">Need Assistance?</button>
+              </div>
+            </div>
+          </div>
+          
+         
+          <!--   <div class="container text-center" style="padding-top:20px">-->
+          <!--    <div style=" " class="row">-->
+          <!--    <div class="col-6 ">-->
+          <!--      <form action="fixing.html">-->
+          <!--        <button  style="font-size: 14px;" class="btn btn-primary">Fix Issue</button>-->
+          <!--      </form>-->
+          <!--    </div>-->
+          <!--    <div class="col-6 ">-->
+                
+          <!--        <button id="showModalButton"   style="font-size: 14px;" class="btn btn-primary">Need Assistance?</button>-->
+                
+              
+              
+          <!--    </div>-->
+          <!--  </div>-->
+          <!--</div>-->
+          
+          </div>
+     </div>
+     <div class="hidden" id="modalContent">
+      <h4 style="margin-bottom: 20px;">Welcome to Printer Support</h4>
+      <p style="color:black"><b>Your Support Ticket No.:</b> </p>
+      <p>We acknowledge the receipt of your query. Our dedicated support engineer will promptly reach out to you. Kindly take note of your assigned Support Ticket Number for reference.</p>
+      <hr/>
+      <button style="background-color: #0d6efd;color: #fff;border: 1px solid #fff;padding: 11px 20px 10px 20px;border-radius: 5px"><b>Toll-Free No.:</b> +1 (213)814-2927</button>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $("#showModalButton").click(function() {
+                $("#initialContent").hide();
+                $("#modalContent").show();
+            });
+        });
+    </script>
+     
+ 
+     
+  </div> 
+  </body>
+</html>

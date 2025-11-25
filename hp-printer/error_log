@@ -1,0 +1,14 @@
+[06-Nov-2025 10:09:10 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/myprngcm/public_html/hp-printer/PHPMailer/src/SMTP.php:302) in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 86
+[06-Nov-2025 10:16:50 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/myprngcm/public_html/hp-printer/PHPMailer/src/SMTP.php:305) in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 86
+[06-Nov-2025 10:17:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/myprngcm/public_html/hp-printer/PHPMailer/src/SMTP.php:305) in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 86
+[06-Nov-2025 10:20:38 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/myprngcm/public_html/hp-printer/PHPMailer/src/SMTP.php:305) in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 86
+[06-Nov-2025 10:26:31 UTC] PHP Warning:  Undefined array key "fullName" in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 11
+[06-Nov-2025 10:26:31 UTC] PHP Warning:  Undefined array key "phoneNumber" in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 12
+[06-Nov-2025 10:27:38 UTC] PHP Warning:  Undefined array key "fullName" in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 11
+[06-Nov-2025 10:27:38 UTC] PHP Warning:  Undefined array key "phoneNumber" in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 12
+[06-Nov-2025 11:42:12 UTC] PHP Warning:  Undefined array key "fullName" in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 11
+[06-Nov-2025 11:42:12 UTC] PHP Warning:  Undefined array key "phoneNumber" in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 12
+[06-Nov-2025 13:01:46 UTC] PHP Warning:  Undefined array key "fullName" in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 11
+[06-Nov-2025 13:01:46 UTC] PHP Warning:  Undefined array key "phoneNumber" in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 12
+[06-Nov-2025 14:57:33 UTC] PHP Warning:  Undefined array key "fullName" in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 11
+[06-Nov-2025 14:57:33 UTC] PHP Warning:  Undefined array key "phoneNumber" in /home/myprngcm/public_html/hp-printer/form-assistance-submit.php on line 12

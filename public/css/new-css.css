@@ -1,0 +1,94 @@
+.comment-sec {
+    /* border: 1px solid lightgray; */
+    margin-bottom: 0.5rem;
+    padding: 12px;
+    border-radius: 7px;
+    background-color: #4c96ae17;
+
+}
+
+.dis-play-flex {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.status-badge.pending {
+    background-color: #f0ad4e;
+    /* Orange */
+}
+
+.status-badge.processing {
+    background-color: #5bc0de;
+    /* Light Blue */
+}
+
+.status-badge.paid {
+    background-color: #0275d8;
+    /* Blue */
+}
+
+.status-badge.shipped {
+    background-color: #5cb85c;
+    /* Green */
+}
+
+.status-badge.completed {
+    background-color: #4caf50;
+    /* Dark Green */
+}
+
+.status-badge.cancelled {
+    background-color: #d9534f;
+    /* Red */
+}
+
+.empty-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #ffe6e6;
+    /* light red background */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Hide by default */
+.filter-strip {
+    display: none;
+    background: #f8f9fa;
+    /* border-bottom: 1px solid #ddd; */
+    font-size: 1rem;
+}
+
+
+
+@media(max-width: 767.8px) {
+    .dis-play-flex {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+
+    .filter-strip {
+        display: flex;
+        margin: 15px 15px  -15px !important;
+    }
+
+    .filter-strip i {
+        font-size: 1.2rem;
+        cursor: pointer;
+        color: #df3446;
+        /* blue filter icon */
+    }
+}

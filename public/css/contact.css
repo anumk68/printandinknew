@@ -1,0 +1,72 @@
+.contact-banner-content {
+    width: 100%;
+    /* height: 25vh; */
+    padding: 25px 10px;
+    text-align: center;
+    align-content: center;
+    background-color: #f6f9fc;
+}
+.send-message-form input, textarea{
+padding: 9px;
+margin-top: 1rem;
+}
+.send-message-form{
+    background-color: #f6f9fc;
+    padding: 30px 48px;
+}
+#show-up-btn{
+border: none;
+padding: 12px 25px;
+color: white;
+background-color:var(--blueish-color);
+border-radius: 50px;
+}
+.our-location-img{
+    width: 100%;
+    padding: 48px;
+    padding-left: 0;
+}
+.our-location-img img{
+    width: 100%;
+}
+.align-center-d{
+    align-content: center;
+}
+.send-a-message-btn{
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: var(--blueish-color);
+    border: none;
+    border-radius: 4px;
+    padding: 10px 15px;
+}
+.mt-5cu{
+    margin-top: 3rem;
+}
+.contact-us-form-img{
+    /* border: 1px solid grey; */
+    /* padding: 15px; */
+    /* width: 100%; */
+}
+.contact-us-form-img img{
+    width: 100%;
+}
+
+@media(max-width: 767.8px){
+    .padd-4{
+        padding: 0.5rem 1.7rem;
+    }
+    .our-location-img{
+        padding: 1rem 0;
+    }
+    .mt-5cu{
+        margin-top: 1rem;
+    }
+    .send-message-form{
+        padding: 30px;
+    }
+.contact-banner-content {
+    padding: 12px;
+}
+}
